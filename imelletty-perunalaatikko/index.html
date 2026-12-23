@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imelletty perunalaatikko: valmistuksen toteuma</title>
+    <style>
+      :root {
+        font-family: Inter, "Helvetica Neue", Arial, system-ui, sans-serif;
+        color: #16181d;
+        background: #f7f6f3;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { line-height: 1.65; }
+      .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+
+      header { border-bottom: 2px solid #16181d; padding-bottom: 24px; margin-bottom: 48px; }
+      .brand { display: flex; align-items: baseline; gap: 12px; }
+      .brand .name { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; }
+      .brand .tag { font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; color: #6b7280; }
+      .brand .dot { color: #d9534f; }
+
+      .gift-label {
+        display: inline-block; font-size: 12px; text-transform: uppercase;
+        letter-spacing: 0.18em; color: #d9534f; border: 1px solid #d9534f;
+        padding: 6px 14px; border-radius: 999px; margin-bottom: 28px;
+      }
+      h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800; }
+      .lede { margin-top: 20px; font-size: 19px; max-width: 56ch; color: #374151; }
+
+      section { margin-top: 56px; }
+      h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.16em; color: #6b7280; margin-bottom: 18px; }
+
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+      .card { background: #fff; border: 1px solid #e5e2db; border-radius: 10px; padding: 22px; }
+      .card strong { display: block; font-size: 16px; margin-bottom: 6px; }
+      .card p { font-size: 15px; color: #4b5563; }
+
+      ol.steps { list-style: none; counter-reset: step; }
+      ol.steps li {
+        counter-increment: step; display: flex; gap: 18px; align-items: flex-start;
+        padding: 18px 0; border-top: 1px solid #e5e2db;
+      }
+      ol.steps li::before {
+        content: counter(step, decimal-leading-zero); font-weight: 700; font-size: 15px;
+        color: #d9534f; min-width: 34px;
+      }
+      ol.steps li b { display: block; font-size: 16px; }
+      ol.steps li span { font-size: 15px; color: #4b5563; }
+
+      figure { background: #fff; border: 1px solid #e5e2db; border-radius: 10px; overflow: hidden; }
+      figure img { display: block; width: 100%; height: auto; }
+      figcaption { padding: 14px 18px; font-size: 14px; color: #4b5563; border-top: 1px solid #e5e2db; }
+      .photos { display: grid; gap: 24px; margin-top: 4px; }
+
+      .highlight {
+        background: #16181d; color: #f7f6f3; border-radius: 10px;
+        padding: 30px 26px; margin-top: 56px;
+      }
+      .highlight p { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+      .highlight small { display: block; margin-top: 10px; font-size: 14px; color: #b9bcc4; font-weight: 400; }
+
+      footer { margin-top: 72px; border-top: 2px solid #16181d; padding-top: 20px; font-size: 14px; color: #6b7280; }
+      footer a { color: #16181d; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <span class="name">Perunalaatikko<span class="dot">.</span></span>
+          <span class="tag">Valmistuksen toteuma</span>
+        </div>
+      </header>
+
+      <main>
+        <span class="gift-label">Jouluruoka</span>
+        <h1>Imelletty perunalaatikko</h1>
+        <p class="lede">
+          Imelletty perunalaatikko valmistettiin 23.12.2026 Marttojen reseptin mukaan.
+          Tämä sivu kattaa valmistuksen toteutuneet vaiheet, mittaukset ja havainnot.
+        </p>
+
+        <section>
+          <h2>Toteutuneet vaiheet</h2>
+          <ol class="steps">
+            <li><div><b>Perunoiden valinta</b><span>Valittiin isohkoja jauhoisia perunoita noin 2,5 kg.</span></div></li>
+            <li><div><b>Kuorinta ja pesu</b><span>Pestiin ja kuorittiin perunat.</span></div></li>
+            <li><div><b>Keittäminen</b><span>Keitettiin perunat suolattomassa vedessä kypsiksi.</span></div></li>
+            <li><div><b>Keitinvesi talteen</b><span>Kaadettiin keitinvesi talteen myöhempää käyttöä varten.</span></div></li>
+            <li><div><b>Soseutus</b><span>Survoitiin perunat käsin.</span></div></li>
+            <li><div><b>Ohennus</b><span>Ohennettiin survosta 3 desilitralla keitinvettä.</span></div></li>
+            <li><div><b>Jauhojen lisäys I</b><span>Lisättiin puolet vehnäjauhoista soseen ollessa noin 60-asteista, mikä mitattiin kolmesta kohdasta.</span></div></li>
+            <li><div><b>Uuniin</b><span>Laitettiin kannellinen kattila uuniin. Lämpötila vaihteli keskimäärin välillä 55–60 astetta kattilan kahvasta mitattuna, ja nuppiin asetettu lämpötila oli noin 70 astetta.</span></div></li>
+            <li><div><b>Jauhojen lisäys II</b><span>Sekoitettiin loput jauhot puolen tunnin kuluttua.</span></div></li>
+            <li><div><b>Sekoitukset</b><span>Sekoitettiin noin kahden tunnin kohdalla, 1,5 tuntia loppujauhojen lisäämisestä, sekä noin kolmen tunnin kohdalla, jolloin lämpötila oli noussut noin 62 asteeseen.</span></div></li>
+            <li><div><b>Imeltäminen</b><span>Imellettiin uunissa yhteensä 3,5 tuntia.</span></div></li>
+            <li><div><b>Maito</b><span>Lisättiin maitoa 4 desilitraa.</span></div></li>
+            <li><div><b>Maustelu</b><span>Lisättiin suolaa ja noin 3 ruokalusikollista siirappia.</span></div></li>
+            <li><div><b>Vuokiin</b><span>Kaadettiin seos kahteen voideltuun vuokaan puolilleen ja laitettiin voinokareita pinnalle.</span></div></li>
+            <li><div><b>Paisto</b><span>Paistettiin vuokia yli kaksi tuntia päällekkäin tasalämmöllä. Lopussa lämpötila nostettiin noin 20 minuutiksi 175 asteeseen.</span></div></li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>Kuvat valmistuksesta</h2>
+          <div class="photos">
+            <figure>
+              <img src="PXL_20261223_083228385.MP.jpg" alt="Perunoita keittyy kattilassa." />
+              <figcaption>Klo 8.32: perunat keittyvät suolattomassa vedessä.</figcaption>
+            </figure>
+            <figure>
+              <img src="PXL_20261223_094808896.jpg" alt="Kattila uunissa lämpömittarin kanssa." />
+              <figcaption>Klo 9.48: imeltäminen uunissa, lämpötilaa seurattiin mittarilla.</figcaption>
+            </figure>
+            <figure>
+              <img src="PXL_20261223_163127512.jpg" alt="Valmis perunalaatikko uunivuuassa." />
+              <figcaption>Klo 16.31: valmis imelletty perunalaatikko.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section>
+          <h2>Keskeiset arvot</h2>
+          <div class="grid">
+            <div class="card">
+              <strong>Imeltymislämpötila</strong>
+              <p>Noin 60 astetta jauhojen lisäyshetkellä; imeltymisalue 55–70 astetta.</p>
+            </div>
+            <div class="card">
+              <strong>Imeltymisaika</strong>
+              <p>Yhteensä 3,5 tuntia uunissa.</p>
+            </div>
+            <div class="card">
+              <strong>Paistolämpötila</strong>
+              <p>Noin 150 astetta yli kaksi tuntia; lopuksi 175 astetta noin 20 minuutiksi.</p>
+            </div>
+            <div class="card">
+              <strong>Määrä</strong>
+              <p>2,5 kg perunoita; 20 annosta Marttojen reseptin mukaan.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="highlight">
+          <p>Toteumassa imeltymislämpötila ja -aika olivat onnistumisen kannalta ratkaisevia.</p>
+          <small>Sose imeltui 3,5 tuntia 55–62 asteen lämpötilassa, jolloin perunan tärkkelys hajoaa makeiksi sokeroiksi.</small>
+        </div>
+      </main>
+
+      <footer>
+        <p>Resepti: <a href="https://www.martat.fi/reseptit/imelletty-perunalaatikko/">Martat: Imelletty perunalaatikko</a>. Toteuma 23.12.2026.</p>
+      </footer>
+    </div>
+  </body>
+</html>
