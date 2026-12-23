@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lahjakortti: Tekoälykurssi</title>
+    <style>
+      :root {
+        font-family: Inter, "Helvetica Neue", Arial, system-ui, sans-serif;
+        color: #16181d;
+        background: #f7f6f3;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { line-height: 1.65; }
+      .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+
+      header { border-bottom: 2px solid #16181d; padding-bottom: 24px; margin-bottom: 48px; }
+      .brand { display: flex; align-items: baseline; gap: 12px; }
+      .brand .name { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; }
+      .brand .tag { font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; color: #6b7280; }
+      .brand .dot { color: #d9534f; }
+
+      .gift-label {
+        display: inline-block; font-size: 12px; text-transform: uppercase;
+        letter-spacing: 0.18em; color: #d9534f; border: 1px solid #d9534f;
+        padding: 6px 14px; border-radius: 999px; margin-bottom: 28px;
+      }
+      h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800; }
+      .lede { margin-top: 20px; font-size: 19px; max-width: 56ch; color: #374151; }
+
+      section { margin-top: 56px; }
+      h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.16em; color: #6b7280; margin-bottom: 18px; }
+
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+      .card { background: #fff; border: 1px solid #e5e2db; border-radius: 10px; padding: 22px; }
+      .card strong { display: block; font-size: 16px; margin-bottom: 6px; }
+      .card p { font-size: 15px; color: #4b5563; }
+
+      ol.steps { list-style: none; counter-reset: step; }
+      ol.steps li {
+        counter-increment: step; display: flex; gap: 18px; align-items: flex-start;
+        padding: 18px 0; border-top: 1px solid #e5e2db;
+      }
+      ol.steps li::before {
+        content: counter(step, decimal-leading-zero); font-weight: 700; font-size: 15px;
+        color: #d9534f; min-width: 34px;
+      }
+      ol.steps li b { display: block; font-size: 16px; }
+      ol.steps li span { font-size: 15px; color: #4b5563; }
+
+      .highlight {
+        background: #16181d; color: #f7f6f3; border-radius: 10px;
+        padding: 30px 26px; margin-top: 56px;
+      }
+      .highlight p { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+      .highlight small { display: block; margin-top: 10px; font-size: 14px; color: #b9bcc4; font-weight: 400; }
+
+      footer { margin-top: 72px; border-top: 2px solid #16181d; padding-top: 18px;
+               display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+      footer span { font-size: 13px; color: #6b7280; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <span class="name">diniko<span class="dot">.</span></span>
+          <span class="tag">Tuotekehitys &amp; konsultointi</span>
+        </div>
+      </header>
+
+      <span class="gift-label">Joululahja 2026 &middot; Jaana &amp; Jarmo (J&amp;J)</span>
+      <h1>Tekoälykurssi,<br />räätälöity teitä varten.</h1>
+      <p class="lede">
+        Jaana ja Jarmo: tämä on kutsu kolmen tunnin henkilökohtaiselle
+        tekoälykurssille, joka järjestetään teidän luonanne. Sisältö
+        muotoutuu yhdessä teidän töistänne ja asioistanne &ndash;
+        kyse ei ole valmiiksi rakennetusta kalvosarjasta.
+      </p>
+
+      <section>
+        <h2>Kurssin sisältö</h2>
+        <ol class="steps">
+          <li>
+            <div>
+              <b>Mitä tekoäly on – ja mitä se ei ole</b>
+              <span>Poistetaan sekä pelot että liian suuret odotukset: käydään läpi, miten tekoäly oikeasti toimii ja milloin se erehtyy.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <b>Kartoitetaan teidän työtehtävänne</b>
+              <span>Keskustellaan, mitkä tehtävät vievät eniten aikaa, ja rakennetaan harjoitukset niiden pohjalta suoraan paikan päällä.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <b>Käytännön harjoittelu omilla laitteillanne</b>
+              <span>Tekoäly apurina tarjouksissa, asiakasviesteissä, asiakirjoissa ja suunnittelussa.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <b>Muistilista kotiin</b>
+              <span>Kurssin päätteeksi kootaan yhden sivun opas, jossa on työkalun osoite ja valmiit apukehotteet.</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Tiedot</h2>
+        <div class="grid">
+          <div class="card">
+            <strong>Kesto</strong>
+            <p>2&ndash;3 tuntia, yksi istunto, tauko puolivälissä</p>
+          </div>
+          <div class="card">
+            <strong>Paikka</strong>
+            <p>Teillä kotona</p>
+          </div>
+          <div class="card">
+            <strong>Tarvitsette</strong>
+            <p>Omat tietokoneet tai tabletit. Kaiken muun hoitaa Niko.</p>
+          </div>
+          <div class="card">
+            <strong>Ajankohta</strong>
+            <p>Sovitaan yhdessä joulun alla</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="highlight">
+        <p>Ottakaa mukaan vain uteliaisuutenne. Lähtötasolla ei ole väliä – jatketaan siitä, missä olette nyt.</p>
+        <small>Kurssin pitäjä ja lahjan antaja: Niko Laukkanen &middot; diniko</small>
+      </div>
+
+      <footer>
+        <span>diniko &middot; diniko.fi</span>
+        <span>Hyvää joulua 2026</span>
+      </footer>
+    </div>
+  </body>
+</html>
