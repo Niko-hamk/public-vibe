@@ -64,6 +64,22 @@
       th, td { text-align: left; padding: 12px 18px; border-top: 1px solid #e5e2db; }
       th { font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; color: #6b7280; font-weight: 600; }
 
+      .banner {
+        background: #16181d; color: #f7f6f3; border-radius: 10px;
+        padding: 30px 24px 26px; margin-bottom: 48px; position: relative;
+        overflow: hidden; text-align: center;
+      }
+      .banner .decor { font-size: 20px; letter-spacing: 16px; color: #d9534f; margin-bottom: 12px; }
+      .banner h2 { font-size: clamp(24px, 4vw, 32px); letter-spacing: -0.01em; margin: 0 0 8px; }
+      .banner p { font-size: 15px; color: #b9bcc4; margin: 0; }
+      .banner .lumi { position: absolute; top: -14px; font-size: 14px; color: #f7f6f3; opacity: 0; animation: lumisade 7s linear infinite; }
+      @keyframes lumisade {
+        0% { transform: translateY(0); opacity: 0; }
+        10% { opacity: 0.8; }
+        90% { opacity: 0.8; }
+        100% { transform: translateY(140px); opacity: 0; }
+      }
+
       footer { margin-top: 72px; border-top: 2px solid #16181d; padding-top: 20px; font-size: 14px; color: #6b7280; }
       footer a { color: #16181d; }
     </style>
@@ -78,6 +94,16 @@
       </header>
 
       <main>
+        <div class="banner">
+          <span class="lumi" style="left: 8%; animation-delay: 0s;">❄</span>
+          <span class="lumi" style="left: 28%; animation-delay: 2s; animation-duration: 8s;">❄</span>
+          <span class="lumi" style="left: 52%; animation-delay: 4s; animation-duration: 6s;">❄</span>
+          <span class="lumi" style="left: 74%; animation-delay: 1s; animation-duration: 9s;">❄</span>
+          <span class="lumi" style="left: 90%; animation-delay: 5s; animation-duration: 7s;">❄</span>
+          <div class="decor">❄ ❄ ❄</div>
+          <h2>Hyvää joulua 2026!</h2>
+        </div>
+
         <span class="gift-label">Jouluruoka</span>
         <h1>Imelletty perunalaatikko</h1>
         <p class="lede">
